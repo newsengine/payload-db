@@ -27,7 +27,7 @@
   "dependencies": {
     "@opennextjs/cloudflare": "^1.6.5",
     "@payloadcms/db-d1-sqlite": "3.59.1",
-    "@payloadcms/next": "3.59.1",
+    "@payloadcms/next": "3.88.0",
     "@payloadcms/richtext-lexical": "3.59.1",
     "@payloadcms/storage-r2": "3.59.1",
     "@payloadcms/ui": "3.59.1",
